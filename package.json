@@ -1,5 +1,7 @@
 {
   "name": "url-connector",
+  "version": "1.0.0",
+  "description": "Simple media connector that pulls image from given URL",
   "private": true,
   "devDependencies": {
     "@types/bun": "latest"
@@ -13,7 +15,7 @@
       "logEnabled": ""
     },
     "mappings": {},
-    "supportedAtuh": [
+    "supportedAuth": [
       "staticKey"
     ]
   },
